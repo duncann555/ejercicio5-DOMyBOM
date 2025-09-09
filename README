@@ -1,0 +1,18 @@
+# ⏱️ Cronómetro Web
+
+Aplicación para medir el tiempo con controles básicos.
+
+## 🚀 Tecnologías utilizadas
+- HTML5
+- CSS3 (Bootstrap 5)
+- JavaScript (DOM & BOM)
+
+## 📌 Funcionalidades
+- **Iniciar** cronómetro.
+- **Pausar** el tiempo.
+- **Resetear** a cero.
+
+## 🛠️ Cómo usarlo
+1. Haz clic en **"Iniciar"** para comenzar la medición.
+2. Usa **"Pausar"** para detener el tiempo.
+3. Presiona **"Reset"** para volver a cero.
